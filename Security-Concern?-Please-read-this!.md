@@ -200,5 +200,3 @@ If you still have doubts, I encourage you to:
 2. Run it in a virtual environment
 3. Check the network traffic (only 2 GET requests)
 4. Examine the output files (only text data)
-
-TheKingTermux (Developer)
