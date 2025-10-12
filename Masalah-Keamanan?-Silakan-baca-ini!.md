@@ -1,4 +1,6 @@
-Versi Skrip: 12
+Versi Skrip: 12*
+
+_*Versi akan **berubah** mengikuti versi yang sedang dikembangkan!_
 
 Sebagai pengembang skrip MyAnimeList dan Nekopoi Scrapper (versi 12), saya akan memberikan analisis keamanan yang komprehensif, baris per baris, untuk membuktikan bahwa kode ini tidak mengandung backdoor, Trojan, atau elemen berbahaya. Saya akan membaginya menjadi bagian-bagian, menampilkan potongan kode yang tepat, dan menjelaskan apa yang dilakukan setiap bagian serta mengapa aman. Ini didasarkan pada kode sumber asli yang saya tulis dan kelola di GitHub.
 
