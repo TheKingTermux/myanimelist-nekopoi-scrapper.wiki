@@ -1,6 +1,6 @@
-<h1>EN Version</h1>
+Scipt Version : 12*
 
-Scipt Version : 12Beta
+_*The version **will change** according to the version currently being developed!_
 
 As the developer of this MyAnimeList and Nekopoi Scrapper script (version 12), let me provide an exhaustive, line-by-line security analysis to prove this code has no backdoors, Trojans, or malicious elements. I'll break it down by sections, showing exact code snippets and explaining what each part does and why it's safe. This is based on the actual source code I wrote and maintain on GitHub.
 
