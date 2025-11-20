@@ -153,7 +153,6 @@ A: Belum, tapi GUI desktop sudah cukup mudah.
 ## Dukungan dan Kontak
 
 - **GitHub Issues**: Laporkan bug atau minta fitur di `https://github.com/TheKingTermux/myanimelist-nekopoi-scrapper/issues`
-- **Discord/Forum**: Belum ada, tapi bisa diskusi di GitHub.
 
 Terima kasih telah menggunakan MyAnimeList dan Nekopoi Scrapper! Nikmati menjelajahi dunia anime dengan mudah. 🚀
 
