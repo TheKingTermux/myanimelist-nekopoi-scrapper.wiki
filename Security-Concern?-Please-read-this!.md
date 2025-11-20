@@ -1,11 +1,163 @@
-Script Version: 13*
+# MyAnimeList and Nekopoi Scrapper Wiki
 
+**Script Version: 13***
 _*Version will **change** following the currently developed version!_
 
-As the developer of the MyAnimeList and Nekopoi Scrapper script (version 13), I provide a comprehensive line-by-line security analysis to prove that this code contains no backdoors, Trojans, or harmful elements. This is based on the original source code I wrote and maintain on GitHub. Version 13 adds proxy support, retry logic with exponential backoff, a desktop GUI with Tkinter, and multi-language support, but maintains the core architecture as safe.
+Welcome to the official wiki for **MyAnimeList and Nekopoi Scrapper**! This is a simple and safe tool designed to collect anime data from popular websites like MyAnimeList (MAL) and Nekopoi. The script helps you easily get information about seasonal anime, hentai schedules, and related data.
+
+This project is fully open-source and transparent, built with pure Python without any harmful elements. Let's explore the latest features and how to use them!
+
+## What is MyAnimeList and Nekopoi Scrapper?
+
+Imagine you want to know what anime are coming out in a certain season, or the latest hentai release schedule. Normally, you'd have to visit websites one by one and note them down manually. This script does that for you automatically!
+
+- **MyAnimeList (MAL)**: The world's largest anime database site. We collect seasonal data like anime titles, genres, episode counts, and ratings.
+- **Nekopoi**: A site focused on hentai content. We collect the latest release schedules.
+
+Data is collected from public websites and saved on your computer as text, JSON, CSV, or PDF files. No data is sent to any other servers – everything is local and private.
+
+## Main Features (Including New Features in Version 13)
+
+Version 13 brings many improvements to make the experience easier and more flexible. Here are the main features:
+
+### 1. **Automatic Data Collection**
+   - Fetch anime data from MAL based on year and season (Spring, Summer, Fall, Winter).
+   - Fetch hentai schedules from Nekopoi.
+   - Filter by member count (e.g., anime with more than 10,000 members).
+   - Data includes title, genre, release date, duration, and score.
+
+### 2. **New Interface: Desktop GUI (New Feature!)**
+   - Don't like command line? Use the easy graphical interface with windows and buttons.
+   - Built with Tkinter, a standard Python library.
+   - Easy inputs: Select year, season, and member threshold.
+   - Preview data before saving.
+   - Progress bars to see scraping progress.
+
+### 3. **Multi-Language Support (New Feature!)**
+   - Interface available in 9 languages: Indonesian, English, Japanese, Spanish, Chinese, Korean, French, German, and Portuguese.
+   - Switch languages anytime without restarting.
+   - File output headers are also translated based on selected language.
+
+### 4. **Multi-Format Export (New Feature!)**
+   - Save data as TXT (plain text), JSON (for programmers), CSV (for spreadsheets), or PDF (for printing).
+   - Choose your preferred format when saving.
+
+### 5. **Search and Filtering (New Feature!)**
+   - Search anime by title, genre, studio, or member count.
+   - Real-time filtering in GUI to find the anime you're looking for.
+
+### 6. **Better Error Handling**
+   - Automatic retry with exponential backoff if connection fails.
+   - Optional proxy support to avoid website blocks.
+   - 15-second timeout to prevent the script from hanging.
+
+### 7. **Data Usage Tracking**
+   - See how much data was downloaded (in bytes).
+   - Data saved in `data_usage.txt` for future sessions.
+
+### 8. **Security and Transparency**
+   - Open-source code on GitHub.
+   - No backdoors or malware.
+   - All operations local, no data sent outside except requests to MAL and Nekopoi.
+
+## How to Install (Easy for Beginners)
+
+Don't worry if you're not a programmer! Installation is very simple. Follow these steps:
+
+### Step 1: Download the Script
+- Visit the GitHub repository: `https://github.com/TheKingTermux/myanimelist-nekopoi-scrapper`
+- Click "Download ZIP" or clone with Git if you know how.
+
+### Step 2: Run Start.bat
+- In the script folder, double-click `Start.bat`.
+- It will check and install Python and dependencies automatically.
+- If Python isn't installed, the script will download it for you.
+
+### Step 3: Choose Mode
+- After installation, choose between CLI (command line) or GUI (graphical interface).
+
+### Required Dependencies
+The `requirements.txt` file contains needed libraries:
+```
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+pandas>=1.3.0
+reportlab>=3.6.0
+```
+These are all standard and safe libraries, installed automatically by `Start.bat`.
+
+## How to Use
+
+### CLI Mode (Command Line Interface)
+1. Run `Start.bat` and choose "CLI Mode".
+2. Enter year (e.g., 2023).
+3. Choose season: 1 (Spring), 2 (Summer), 3 (Fall), 4 (Winter).
+4. Enter member threshold (e.g., 5K for 5,000 members).
+5. Choose source: MAL only, Nekopoi only, or both.
+6. Wait for process to finish – there's a fun loading animation!
+7. Data saved in `AnimeList/` folder as TXT file.
+
+### GUI Mode (Graphical User Interface) – New in Version 13!
+1. Run `Start.bat` and choose "GUI Mode".
+2. A window will open with input forms.
+3. Fill in year, season, member threshold.
+4. Select language if you want to change (default English).
+5. Click "Scrape Data" – watch the progress bar!
+6. Preview data in the table.
+7. Search or filter if needed.
+8. Choose export format (TXT, JSON, CSV, PDF) and save.
+
+### Example Output
+Output file will look like this (in English):
+```
+Anime Data for Fall 2023 Season
+Minimum Members: 5000
+
+Title: Spy x Family Season 2
+Genre: Action, Comedy
+Episodes: 12 eps 
+Duration: 24 min
+Date: 2023-10-07
+Score: 8.5 (Planned) 
+Members: 250000 (Planned)
+```
+
+## Security and Privacy
+
+We care deeply about security. Here's a simple explanation:
+
+- **No Malware**: Code is fully transparent and checkable on GitHub. No viruses, Trojans, or backdoors.
+- **Local Data Only**: All data stays on your computer. Nothing sent to internet except requests to MAL and Nekopoi.
+- **Optional Proxy**: If sites block your IP, use proxy to temporarily change IP address. Proxies are not stored or shared.
+- **No Data Collection**: Script only collects public data from websites, not your personal data.
+
+If in doubt, run in a virtual machine or check the code yourself.
+
+## FAQ (Frequently Asked Questions)
+
+**Q: Is this legal?**
+A: Yes, since it collects publicly available data that's free. Don't use for commercial purposes without permission.
+
+**Q: Why does it need Python?**
+A: Script is written in Python, a popular programming language. `Start.bat` installs it automatically.
+
+**Q: What if connection is slow?**
+A: There's automatic retry and proxy support. If still fails, try again later.
+
+**Q: Can I contribute?**
+A: Sure! Fork the repo on GitHub and make a pull request.
+
+**Q: Is there a mobile version?**
+A: Not yet, but the desktop GUI is already easy enough.
+
+## Support and Contact
+
+- **GitHub Issues**: Report bugs or request features at `https://github.com/TheKingTermux/myanimelist-nekopoi-scrapper/issues`
+
+Thanks for using MyAnimeList and Nekopoi Scrapper! Enjoy exploring the anime world easily. 🚀
 
 ## Code Summary and Architecture
-This is a pure Python script (~893 lines for CLI + 541 lines for GUI + 446 lines for localization) that collects public anime data from two websites and saves it locally. No compiled binaries, no external dependencies beyond standard libraries, and no continuously running processes. Version 13 introduces optional proxy support and retry automation to avoid anti-scraping blocks, GUI for user interface, and localization system for 9 languages, but all operations remain local and transparent.
+This is a pure Python script (~893 lines for CLI + 576 lines for GUI + 1417 lines for localization) that collects public anime data from two websites and saves it locally. No compiled binaries, no external dependencies beyond standard libraries, and no continuously running processes. Version 13 introduces optional proxy support and retry automation to avoid anti-scraping blocks, GUI for user interface, and localization system for 9 languages, but all operations remain local and transparent.
 
 ## 1. Import Section (Lines 1-10)
 ```python
@@ -225,7 +377,7 @@ from localization import i18n
 - **Imports from main script**: Uses previously analyzed safe functions.
 - **Localization import**: Local translation system, no external calls.
 
-**AnimeScraperGUI Class (Lines 30-541)**:
+**AnimeScraperGUI Class (Lines 30-576)**:
 - Creates Tkinter GUI interface.
 - Manages user inputs, scraping, saving, and filtering.
 - Uses threading for non-blocking operations.
@@ -237,8 +389,8 @@ from localization import i18n
 - Threading for UI responsiveness, not dangerous operations.
 - **No backdoors**: GUI is just a wrapper for safe CLI functions.
 
-## 14. Localization System (localization.py - Lines 1-446)
-**Localization Class (Lines 4-446)**:
+## 14. Localization System (localization.py - Lines 1-1417)
+**Localization Class (Lines 4-1417)**:
 - Manages translations for 9 languages.
 - Loads translation strings from code.
 - Provides methods to change language and get translated text.
